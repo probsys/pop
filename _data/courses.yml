@@ -38,6 +38,10 @@
   name: 'Advanced Topics in Logic: Automated Reasoning and Satisfiability'
   instructor: Marijn Heule
 
+- number: 15-819
+  name: 'Probabilistic Programming Languages'
+  instructor: Feras Saad; Jan Hoffman
+
 - number: 15-836
   name: Substructural Logics
   instructor: Frank Pfenning
